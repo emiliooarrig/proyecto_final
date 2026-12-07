@@ -36,6 +36,10 @@ class Bienvenida extends StatelessWidget {
                   child: Image.asset('assets/senderismo.jpg'),
                 ),
                 const SizedBox(height: 4),
+                const Text(
+                  'Foto: The Alaska Landmine (Flickr), licencia CC BY 2.0',
+                  style: TextStyle(fontSize: 12),
+                ),
                 const SizedBox(height: 16),
                 const Text(
                   'Esta aplicación es la bitácora de un club de excursionistas. '

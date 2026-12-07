@@ -31,7 +31,7 @@ class Creador extends StatelessWidget {
           padding: const EdgeInsets.all(16),
           child: Column(
             children: [
-              const Icon(Icons.hiking, size: 80),
+              const Icon(Icons.computer, size: 80),
               const SizedBox(height: 16),
               Text(
                 nombre,
